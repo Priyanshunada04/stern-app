@@ -135,16 +135,6 @@ docs/screenshots/    screenshots used in this README
 
 ---
 
-## Team and contributions
-
-<!-- Replace with your team's details before submitting -->
-
-| Member | Contributions |
-| --- | --- |
-| Name 1 | … |
-| Name 2 | … |
-| Name 3 | … |
-
 ## Project Documentation
 
 | Document | Link |
