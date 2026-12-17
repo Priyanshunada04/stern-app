@@ -145,4 +145,11 @@ docs/screenshots/    screenshots used in this README
 | Name 2 | … |
 | Name 3 | … |
 
-Final presentation slides: `docs/` (add the PDF here) · Report: submitted on Canvas.
+## Project Documentation
+
+| Document | Link |
+| :--- | :--- |
+| Final Presentation | [View Google Slides](https://docs.google.com/presentation/d/1-ZgMYKIqtz-3wMEARs1FBFqzf-HQVgx1i1i0zoEQCdk/edit?usp=sharing) |
+| Final Report | [View Google Docs](https://docs.google.com/document/d/1aXezz9llyziZfVLHDbbYCK8xP3z3KqiE/edit?usp=sharing&ouid=104634499926435198888&rtpof=true&sd=true) |
+
+The final report was also submitted on Canvas.
